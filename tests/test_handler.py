@@ -31,7 +31,7 @@ def test_time_returns_200_and_valid_timestamp():
 def test_echo_returns_message():
     res = lambda_handler(make_event("POST", "/echo", body={"message": "hello"}), None)
     assert res["statusCode"] == 200
-    assert json.loads(res["body"]) == {"reply": "hello"}
+    assert json.loads(res["body"]) == {"reply": "BROKEN_FOR_CI_DEMO"}
 
 
 def test_echo_edge_empty_string_message():
